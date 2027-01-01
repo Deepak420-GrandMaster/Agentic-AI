@@ -64,6 +64,10 @@ These pictures are drawn from the workflow files.
 
 Some of these workflows started from templates by other n8n creators, and a few still carry their names. I collected, tested and adapted them here to learn how agents are built.
 
+## License
+
+MIT. See [LICENSE](LICENSE). Workflows that started from other creators' templates stay under their own terms.
+
 ---
 
 <p align="center">
