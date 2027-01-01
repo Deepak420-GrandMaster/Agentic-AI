@@ -1,38 +1,72 @@
-# 🧠 AI Agent Library  
-by **Deepak Prajapati**  
+# AI Agent Library
 
-![Status](https://img.shields.io/badge/Ready--to--Use-Yes-brightgreen)  
-![n8n](https://img.shields.io/badge/Built%20for-n8n-blue)  
-![License](https://img.shields.io/badge/License-MIT-lightgrey)  
+![n8n](https://img.shields.io/badge/n8n-EA4B71?logo=n8n&logoColor=white) ![25 workflows](https://img.shields.io/badge/25%20workflows-257de0) ![MIT License](https://img.shields.io/badge/MIT%20License-green)
 
-A curated library of **production-ready AI agents** designed in **n8n** for real business use.  
-Each agent comes with:  
+A collection of **n8n** workflows for email, leads, social media, voice calls and daily tasks. Import one, connect your accounts, and try it.
 
-✅ Pre-built workflows (`.json` / `.zip`)  
-✅ Prompt engineering templates  
-✅ Setup instructions  
-✅ Sticky Notes (for quick copy-paste into n8n)  
+![Gmail auto responder](images/gmail-auto-responder.png)
+
+*Gmail auto responder: AI decides if an email needs a reply, writes one, and saves it as a draft for you to check.*
+
+**Jump to:** [The agents](#the-agents) · [See inside](#see-inside) · [Try one](#try-one)
+
+## The agents
+
+| Agent | What it does |
+|---|---|
+| 📧 [Gmail Auto Responder](Agents/Gmail%20Auto%20Responder) | Drafts replies to emails that need one |
+| ✉️ [Cold Email](Agents/Cold%20Email) | Sends a series of emails from a Google Sheet |
+| 👥 [HR AI Agent](Agents/HR%20AI%20Agent.json) | Reads CVs and scores them against a job ([full project](https://github.com/Deepak420-GrandMaster/HR-AI-Agent)) |
+| ✅ [To-Do App](Agents/To%20do%20App) | Turns Telegram voice notes into Todoist tasks |
+| 🎙️ [Voice Agent](Agents/Voice%20Agent) | Makes calls, checks the calendar and books a slot |
+| 📱 [Social Media Manager](Agents/Social%20Media%20) | Posts videos to several platforms |
+| 🗂️ [Social Media Agents](Agents/Social%20Media%20Agents) | A main agent that hands work to a CRM agent and a calendar agent |
+| 🕵️ [Lead Scraper](Agents/Lead%20scrapper) | Finds leads, checks their emails and writes a first message |
+| 🔎 [LinkedIn Leads](Agents/Linkedin%20Scrape) | Collects leads into a sheet and checks their emails |
+| ⚠️ [Error Handler](Agents/Error%20Handler) | Emails you when a workflow fails |
+| 💾 [Auto Backup](Agents/Autowork%20flow) | Saves all your workflows to Google Drive |
+
+`Agents/Current Tester` holds my experiments.
+
+## See inside
+
+These pictures are drawn from the workflow files.
+
+<details>
+<summary><b>To-do app on Telegram</b></summary>
+
+<br>
+
+![To-do app](images/to-do-app.png)
+
+</details>
+
+<details>
+<summary><b>Cold email</b></summary>
+
+<br>
+
+![Cold email](images/cold-email.png)
+
+</details>
+
+## Try one
+
+1. Download the agent's `.json` file
+2. In n8n, choose *Workflows > Import from File*
+3. Connect your own accounts in each step that needs one
+4. Replace any names, email addresses and phone numbers with your own
+5. Test it with your own data before you switch it on
+
+> **Before you use the lead and email agents:** follow the rules on personal data (such as GDPR), and the terms of each website.
+
+## Credits
+
+Some of these workflows started from templates by other n8n creators, and a few still carry their names. I collected, tested and adapted them here to learn how agents are built.
 
 ---
 
-## 📋 Available Agents  
-
-| # | Agent | Link | What It Does |
-|---|-------|------|--------------|
-| 1 | 📂 **Auto-Work Flow Agent** | [View Workflow](https://github.com/Deepak420-GrandMaster/Agentic-AI/tree/main/Agents/Autowork%20flow) | Automatically backs up & manages n8n workflows. |
-| 2 | ✉️ **Cold Email Agent** | [View Workflow](https://github.com/Deepak420-GrandMaster/Agentic-AI/tree/main/Agents/Cold%20Email) | Generates and sends AI-personalized cold emails. |
-| 3 | ⚠️ **Error Handler Agent** | [View Workflow](https://github.com/Deepak420-GrandMaster/Agentic-AI/tree/main/Agents/Error%20Handler) | Captures workflow errors & sends instant alerts. |
-| 4 | 📧 **Gmail Auto Responder** | [View Workflow](https://github.com/Deepak420-GrandMaster/Agentic-AI/tree/main/Agents/Gmail%20Auto%20Responder) | Auto-replies to Gmail messages using AI. |
-| 5 | 🕵️‍♂️ **Lead Scraper Agent** | [View Workflow](https://github.com/Deepak420-GrandMaster/Agentic-AI/tree/main/Agents/Lead%20scrapper) | Scrapes targeted leads and stores in Google Sheets. |
-| 6 | 👥 **Scrape LinkedIn Agent** | [View Workflow](https://github.com/Deepak420-GrandMaster/Agentic-AI/tree/main/Agents/Linkedin%20Scrape) | Extracts LinkedIn data (name, title, company). |
-| 7 | 📱 **Social Media Manager** | [View Workflow](https://github.com/Deepak420-GrandMaster/Agentic-AI/tree/main/Agents/Social%20Media%20) | Automates posts, engagement & analytics. |
-| 8 | 📱 **Social Media Agents** | [View Workflow](https://github.com/Deepak420-GrandMaster/Agentic-AI/tree/main/Agents/Social%20Media%20Agents) | Multi-agent workflows for social media automation. |
-| 9 | ✅ **To-Do App Agent** | [View Workflow](https://github.com/Deepak420-GrandMaster/Agentic-AI/tree/main/Agents/To%20do%20App) | Creates, manages & tracks tasks in to-do format. |
-| 10 | 🎙 **Voice Agent** | [View Workflow](https://github.com/Deepak420-GrandMaster/Agentic-AI/tree/main/Agents/Voice%20Agent) | Converts text prompts into natural-sounding voice interactions. |
-
-## ⚡ Quick Start  
-
-1. **Clone this repo**  
-   ```bash
-   git clone https://github.com/yourusername/ai-agent-library.git
-   cd ai-agent-library
+<p align="center">
+  👨‍💻 <b>Prepared by Deepak Prajapati</b><br>
+  <a href="https://deepak420-grandmaster.github.io/Deepak_Prajapati_portfolio.github.io/">Portfolio</a> · <a href="https://www.linkedin.com/in/deepak-prajapati-695963204">LinkedIn</a> · <a href="https://github.com/Deepak420-GrandMaster">GitHub</a>
+</p>
